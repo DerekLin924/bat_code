@@ -388,6 +388,10 @@
 
 
 ### 华为
+[2026 华为笔试 华为机考非 AI 方向 11 月 25 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=d2b3e9eb22824f638170b8321a2af83d)
+
+[2026 华为笔试 华为机考 AI 方向 11 月 25 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=e22420d85d0b40d382e4458e761fd60f)
+
 [2026 华为笔试 华为机考非 AI 方向 11 月 20 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=8326403072bf4a6191132f04015b683c)
 
 [2026 华为笔试 华为机考 AI 方向 11 月 20 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=91b60342adea417492adc0a1d916a481)
