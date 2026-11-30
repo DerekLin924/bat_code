@@ -388,6 +388,10 @@
 
 
 ### 华为
+[2026 华为笔试 华为机考非 AI 方向 11 月 20 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=8326403072bf4a6191132f04015b683c)
+
+[2026 华为笔试 华为机考 AI 方向 11 月 20 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=91b60342adea417492adc0a1d916a481)
+
 [2026 华为笔试 华为机考非AI方向11 月 6 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=d583e281910d484db77d8a0d588703a4)
 
 [2026 华为笔试 华为机考AI方向11 月 6 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=67277a52e4a543fe9fa2c33a2c04180f)
@@ -1046,6 +1050,8 @@
 
 
 ### 虾皮
+[2026 虾皮笔试 虾皮 11 月 15 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=828b7271806b483fa7cb0d85bf09e0de)
+
 [2026 虾皮笔试 虾皮笔试题 春招笔试真题解析 0310](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=c5f5b2971d5c485c95e7ea02b4560ea0)
 
 [2025 虾皮笔试 虾皮笔试题 0817](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=ef607ba0d0f84011a540f12762277ac4)
