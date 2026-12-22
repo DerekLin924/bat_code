@@ -1,6 +1,8 @@
 
 
 ### 拼多多
+[2026 拼多多笔试 拼多多 12 月 20 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=3b7fe964e7904eb995ed17b3d626868a)
+
 [2026 拼多多笔试 拼多多 10 月 25 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=03d66f2876b348518d37cc9c73a100d2)
 
 [2026 拼多多笔试 拼多多 2026 年 10 月 11 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=b186d67e2711452fa650da6852cef268)

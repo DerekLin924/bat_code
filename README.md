@@ -232,6 +232,8 @@
 
 
 ### 拼多多
+[2026 拼多多笔试 拼多多 12 月 20 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=3b7fe964e7904eb995ed17b3d626868a)
+
 [2026 拼多多笔试 拼多多 10 月 25 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=03d66f2876b348518d37cc9c73a100d2)
 
 [2026 拼多多笔试 拼多多 2026 年 10 月 11 日机考笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=b186d67e2711452fa650da6852cef268)
@@ -388,6 +390,18 @@
 
 
 ### 华为
+[2026 华为笔试 华为机考 AI 方向 12 月 18 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=ad2bd27352bc44a380fa54a0ff4f3dbe)
+
+[2026 华为笔试 华为机考非 AI 方向 12 月 18 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=81abeb8db5c64278ab57aa71eb956ea9)
+
+[2026 华为笔试 华为机考 AI 方向 12 月 9 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=f939d8e8933b4ca5899a0be1d1355a8a)
+
+[2026 华为笔试 华为机考非 AI 方向 12 月 9 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=1c7c2f9a94e2472a903fc01b6891d5a7)
+
+[2026 华为笔试 华为机考非 AI 方向 12 月 4 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=45fb8522827d42099e1ef5d9bad0d05a)
+
+[2026 华为笔试 华为机考 AI 方向 12 月 4 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=13772253df1c444da803b92329427bff)
+
 [2026 华为笔试 华为机考非 AI 方向 11 月 25 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=d2b3e9eb22824f638170b8321a2af83d)
 
 [2026 华为笔试 华为机考 AI 方向 11 月 25 日笔试题与解析](https://www.nowcoder.com/issue/tutorial?zhuanlanId=0ox5Z3&uuid=e22420d85d0b40d382e4458e761fd60f)
